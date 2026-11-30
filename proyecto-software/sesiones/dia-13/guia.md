@@ -13,7 +13,7 @@ El material del día es `app.js`, con `index.html` y `estilos.css` (la página p
 `sesion.php`, `panel.php`, `panel.html` y `panel.js` (la parte del dueño). Necesitas XAMPP encendido
 y el endpoint del Día 12.
 
-Si el Día 12 ya conectaste tu página y tu formulario a la base, como hizo la mayoría en clase, los
+Si el Día 12 ya conectaste tu página y tu formulario a la base, los
 pasos 2 y 5 de la segunda parte son solo para comprobar que funcionan. Lo nuevo de hoy son los tres
 estados, el login y el panel.
 
