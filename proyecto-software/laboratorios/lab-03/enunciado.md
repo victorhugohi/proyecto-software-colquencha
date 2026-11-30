@@ -1,6 +1,6 @@
 # Laboratorio 3 - Producto y calidad
 
-**Entrega:** Día 14, en aula · **Puntaje:** 10 pts
+**Entrega:** Día 14, martes 1 de diciembre, hasta las 19:00 (virtual, por el paro) · **Puntaje:** 10 pts
 **Unidad 4** - Construcción, pruebas y calidad
 
 ## Qué se entrega
@@ -40,6 +40,12 @@ cumplir, y lo que la matriz de pruebas verifica.
 - **Por cada caso normal, al menos uno de error o borde**
 - Al menos una prueba de **seguridad** (inyección)
 - La matriz **corrida**, con resultado PASA/FALLA anotado y las fallas documentadas
+
+## Cómo se entrega (virtual)
+
+Comprime tu carpeta del proyecto en un archivo `.zip` y mándalo por WhatsApp, o manda el enlace de tu repositorio de
+GitHub. Tiene que incluir `esquema.sql`, tus archivos `.php`, la página (`.html`, `.js`, `.css`) y `pruebas.md` con la
+matriz corrida. Tu sistema se carga en XAMPP y se prueba tal como lo mandas, también con MySQL apagado.
 
 ## Requisitos de forma
 
