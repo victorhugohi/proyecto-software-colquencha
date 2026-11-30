@@ -13,6 +13,10 @@ El material del día es `app.js`, con `index.html` y `estilos.css` (la página p
 `sesion.php`, `panel.php`, `panel.html` y `panel.js` (la parte del dueño). Necesitas XAMPP encendido
 y el endpoint del Día 12.
 
+Si el Día 12 ya conectaste tu página y tu formulario a la base, como hizo la mayoría en clase, los
+pasos 2 y 5 de la segunda parte son solo para comprobar que funcionan. Lo nuevo de hoy son los tres
+estados, el login y el panel.
+
 ---
 
 ## Primera parte. Lectura
@@ -35,6 +39,14 @@ Toda pantalla que carga datos tiene tres estados:
 
 Lo habitual es escribir solo el segundo. Sin los otros dos, cuando el servidor está apagado el
 usuario ve una pantalla en blanco y no sabe qué pasó.
+
+![La página del ejemplo con los datos de la base](capturas/13-pagina-con-datos.png)
+
+*Cargó bien: los productos llegan de la base, a través de `productos.php`.*
+
+![La misma página con MySQL apagado](capturas/13-mysql-apagado.png)
+
+*Algo falló: con MySQL apagado, la página dice qué pasó en vez de quedar en blanco.*
 
 ### 3. `fetch` no falla con un error 500
 
@@ -92,6 +104,10 @@ async function cargarProductos() {
 El formulario de pedidos usa las mismas ideas, y el `fetch` además envía datos. El servidor vuelve
 a validarlos, porque el `required` de un formulario se puede quitar con el inspector del navegador.
 
+![El formulario enviado vacío, sin los required](capturas/13-servidor-rechaza.png)
+
+*Sin los `required`, el formulario se envía vacío y el servidor lo rechaza igual.*
+
 Si tu sistema es de reservas o de ventas, tus archivos se llaman distinto (`reservas.php`,
 `ventas.php`), pero los tres estados de la pantalla son los mismos.
 
@@ -138,6 +154,10 @@ function exigir_login(): void
 La protección vive en el servidor. Esconder el enlace al panel en el HTML no protege nada: cualquiera
 puede escribir la dirección de `pedidos.php` en el navegador.
 
+![pedidos.php abierto sin sesión](capturas/13-pedidos-sin-sesion.png)
+
+*Abierto sin entrar, `pedidos.php` responde 401 y no muestra ningún pedido.*
+
 ### 11. El panel del día
 
 Lo primero que el dueño quiere saber al abrir el negocio, en dos o tres números. En la panadería:
@@ -159,6 +179,14 @@ semana.
 En `panel.js`, al abrir la página se pregunta si ya hay sesión. Un 401 ahí no es un error: es la
 respuesta normal cuando nadie entró todavía, y se muestra el formulario para entrar.
 
+![El panel pide usuario y contraseña](capturas/13-panel-login.png)
+
+*Sin sesión, el panel muestra el formulario para entrar.*
+
+![El panel del día con la sesión iniciada](capturas/13-panel-del-dia.png)
+
+*Con el usuario de prueba (duena / pan-del-barrio): los tres números del día y los pedidos de hoy.*
+
 ---
 
 ## Segunda parte. Trabajo en tu proyecto
@@ -166,15 +194,17 @@ respuesta normal cuando nadie entró todavía, y se muestra el formulario para e
 1. Trabaja en tu carpeta de Proyecto de Software, la de `C:\xampp\htdocs` (hoja "Tu carpeta del
    proyecto"), que ya tiene tu página del módulo pasado, tu `esquema.sql` y tus endpoints. Ábrela en
    `http://localhost/proyecto-software/`. No abras el repositorio de Programación Web.
-2. Cambia el `fetch` para que apunte a tu endpoint y comprueba que la página se llena con los datos
-   de tu base.
+2. Comprueba que el `fetch` apunta a tu endpoint y que la página se llena con los datos de tu base.
+   Si todavía lee un `.json`, cámbialo por tu `.php`.
 3. Agrega los tres estados: cargando, con datos y con error. Incluye la comprobación de `.ok` y el
    caso vacío con su propio mensaje.
 4. Prueba el error: detén MySQL en el panel de XAMPP y recarga. Tiene que verse un mensaje, no una
    pantalla en blanco. Vuelve a encender MySQL y comprueba que todo funciona otra vez.
-5. Conecta el formulario de tu problema (el pedido, la reserva, la venta) a tu endpoint que guarda.
-   Quita el `required` de un campo con el inspector y envía el formulario vacío: el servidor tiene
-   que rechazarlo igual.
+5. Comprueba que el formulario de tu problema (el pedido, la reserva, la venta) guarda en la base:
+   envía uno y búscalo en phpMyAdmin. Si todavía no lo conectaste, conéctalo a tu endpoint que
+   guarda. Después quita el `required` de un campo con el inspector (clic derecho sobre el campo →
+   Inspeccionar, y borra la palabra `required`) y envía el formulario vacío: el servidor tiene que
+   rechazarlo igual.
 6. Agrega la tabla `usuarios` a tu `esquema.sql`, con un usuario de prueba. El hash se genera desde
    la consola (en XAMPP, el botón **Shell**):
    `php -r "echo password_hash('tu-clave-de-prueba', PASSWORD_DEFAULT);"`

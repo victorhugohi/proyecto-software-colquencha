@@ -42,12 +42,22 @@ Algunos bordes típicos: cantidad cero, una fecha de ayer, un texto larguísimo,
 sistema de reservas, intentar reservar un turno que ya está ocupado; en uno de ventas, vender más
 unidades de las que hay en stock.
 
+![Un pedido con fecha de ayer](capturas/14-caso-fecha-de-ayer.png)
+
+*El caso P-03 corrido en el ejemplo: con la fecha de ayer, el pedido no se guarda y el mensaje dice
+por qué. Resultado: PASA.*
+
 ### 4. La seguridad también se prueba
 
 Lo que se programó el Día 12 contra la inyección de SQL se puede comprobar sin mirar el código:
 escribiendo `?categoria=1 OR 1=1` en la dirección del endpoint, o una comilla simple en un campo de
 texto. Si el sistema devuelve solo lo correcto y guarda la comilla como texto, la protección
 funciona.
+
+![productos.php con categoria=1 OR 1=1](capturas/14-caso-inyeccion.png)
+
+*La prueba de seguridad en el ejemplo: el endpoint no devuelve todos los productos, responde 400 y
+dice por qué. Resultado: PASA.*
 
 ### 5. Si todo pasa
 
