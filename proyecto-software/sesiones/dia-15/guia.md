@@ -10,9 +10,6 @@ archivo nuevo, `presupuesto.md`. Puedes avanzar a tu ritmo: cuando termines, sig
 día siguiente. El cuestionario del final sirve para comprobar que entendiste; respóndelo con tus
 propias palabras.
 
-Este día empieza con el segundo parcial. La guía es para después del parcial, o para quien quiera
-adelantar.
-
 ---
 
 ## Primera parte. Lectura

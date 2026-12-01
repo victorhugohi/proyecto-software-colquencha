@@ -142,4 +142,5 @@ git push
 
 ## Para la próxima clase
 
-El Día 15 es el segundo parcial, y después se estima cuánto cuesta lo que construiste.
+El Día 15 trata cuánto cuesta lo que construiste: cómo se estima un presupuesto como un rango, y no
+como un número.

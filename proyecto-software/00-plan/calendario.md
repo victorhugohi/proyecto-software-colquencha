@@ -21,18 +21,18 @@ Sede Universitaria Local Colquencha
 | 11 | jue 26 nov | Entorno (XAMPP) y base de datos | |
 | 12 | vie 27 nov | PHP se conecta a la base de datos | |
 | 13 | lun 30 nov | La página se conecta al backend | |
-| 14 | mar 1 dic | Pruebas y calidad | **Laboratorio 3** |
-| 15 | mié 2 dic | Cuánto cuesta el software | **Segundo parcial** |
-| 16 | jue 3 dic | Respaldo y puesta en producción | |
+| 14 | mar 1 y mié 2 dic | Pruebas y calidad | **Segundo parcial** · **Laboratorio 3** |
+| 15 | jue 3 dic | Cuánto cuesta el software | |
+| 16 | vie 4 dic | Respaldo y puesta en producción | |
 | 17 | vie 4 dic | El README como carta de presentación | Sorteo del examen final |
 | 18 y 19 | lun 7 dic | Conclusiones y documento final | Entrega final: 23:59 |
 | 20 | mar 8 y mié 9 dic | Examen final: exposición del proyecto | **Examen final** |
 
-**Turno tarde.** El lunes 23 y el miércoles 25 de noviembre, y el miércoles 2 y el viernes 4 de
-diciembre, la clase de la tarde es virtual: a las 18:00 se llama lista por 15 minutos y después se
-envía el enlace de un video con el contenido del día. El turno tarde da el primer parcial el martes 24,
-junto con el Laboratorio 2, y el segundo parcial el martes 1, junto con el Laboratorio 3. Las demás
-clases son presenciales.
+**Turno tarde.** El lunes 23 y el miércoles 25 de noviembre, y el viernes 4 de diciembre, la clase
+de la tarde es virtual: a las 18:00 se llama lista por 15 minutos y después se envía el enlace de un
+video con el contenido del día. El turno tarde da el primer parcial el martes 24, junto con el
+Laboratorio 2. El lunes 30 de noviembre y el martes 1 de diciembre la clase fue virtual para los dos
+turnos. Las demás clases son presenciales.
 
 **Cómo se aprueba (100 puntos):** asistencia 20 (1 punto por día) · tres laboratorios 30 · primer
 parcial 10 · segundo parcial 15 · examen final 25 (entrega final 15 y exposición 10). Nota mínima de

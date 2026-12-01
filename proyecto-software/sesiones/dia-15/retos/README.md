@@ -1,7 +1,5 @@
 # Retos del Día 15 - Costos
 
-Día de parcial: retos cortos.
-
 ---
 
 ## Nivel base - ¿Presupuesto honesto?

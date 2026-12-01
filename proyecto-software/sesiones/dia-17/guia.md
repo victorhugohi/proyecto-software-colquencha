@@ -142,5 +142,4 @@ git push
 
 ## Para la próxima clase
 
-El Día 17 cierra con el sorteo del orden del examen final. El lunes se escriben las conclusiones y
-se compila el documento final (Días 18 y 19).
+En los Días 18 y 19 se escriben las conclusiones y se compila el documento final.

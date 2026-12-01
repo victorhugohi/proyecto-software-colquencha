@@ -88,8 +88,8 @@ valen lo mismo.
 ## Cronograma
 
 **El miércoles 11 se dan juntos los Días 1 y 2.** El jueves 12 no hay clases, pero cuenta como
-asistencia para todos; el viernes 13 tampoco hay clases. Los Días 18 y 19 se dan juntos el lunes 7,
-porque el examen final necesita dos días. **El documento final y el sistema se congelan el lunes 7 a
+asistencia para todos; el viernes 13 tampoco hay clases. Los Días 16 y 17 se dan juntos el viernes 4, y los
+Días 18 y 19 el lunes 7, porque el examen final necesita dos días. **El documento final y el sistema se congelan el lunes 7 a
 las 23:59.**
 
 ### Semana 1 - Del código al proyecto
@@ -113,11 +113,11 @@ las 23:59.**
 - **Día 11** (jue 26 nov) - Diseño de la **base de datos** a partir de tus datos del módulo 1.
 - **Día 12** (vie 27 nov) - **PHP y MySQL**: tu primer backend devolviendo JSON.
 - **Día 13** (lun 30 nov) - **Conectas tu frontend del módulo 1 con tu propio backend.** Tu proyecto se completa.
-- **Día 14** (mar 1 dic) - **Pruebas y calidad**: matriz de casos de prueba. **Entregas el Laboratorio 3.**
-- **Día 15** (mié 2 dic) - **Segundo parcial** (45 min). Después: **cuánto cuesta** tu software.
+- **Día 14** (mar 1 y mié 2 dic) - **Pruebas y calidad**: matriz de casos de prueba. **Segundo parcial.** **Entregas el Laboratorio 3.**
+- **Día 15** (jue 3 dic) - **Cuánto cuesta** tu software.
 
 ### Semana 4 - Lanzamiento y cierre
-- **Día 16** (jue 3 dic) - Deployment, monitoreo y distribución.
+- **Día 16** (vie 4 dic, junto con el 17) - Deployment, monitoreo y distribución.
 - **Día 17** (vie 4 dic) - **Marketing**: propuesta de valor y cómo se presenta un producto.
 - **Día 18** (lun 7 dic) - Conclusiones y recomendaciones.
 - **Día 19** (lun 7 dic, junto con el 18) - Anexos, documento final y ensayo de la defensa.
@@ -134,7 +134,7 @@ las 23:59.**
 | Asistencia (1 pt por día: 20 días, incluido el jueves 12) | **20** |
 | Laboratorios 1, 2 y 3 | **30** |
 | Primer parcial (Día 10) | **10** |
-| Segundo parcial (Día 15) | **15** |
+| Segundo parcial (Día 14) | **15** |
 | Examen final (Día 20): tu entrega final (15) + tu exposición (10) | **25** |
 | **Total** | **100** |
 
